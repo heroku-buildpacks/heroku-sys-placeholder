@@ -1,0 +1,7 @@
+{
+    "name": "heroku-sys/placeholder",
+    "description": "Reserves the heroku-sys vendor name used internally by the Heroku PHP buildpacks.",
+    "type": "metapackage",
+    "license": "MIT",
+    "homepage": "https://github.com/heroku/heroku-buildpack-php"
+}
